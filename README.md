@@ -29,6 +29,9 @@ Source code: [https://github.com/Health-HCI-Group/ME-rPPG-demo](https://github.c
 ## Training Framework 
 The ME-rPPG was trained on RLAP using PhysBench, with the full code coming soon. 
 
+## License
+ME-rPPG (including both the code and pretrained weights such as `ME.rlap.weights.h5` distributed via [open-rppg](https://github.com/KegangWangCCNU/open-rppg)) remains under the standard **MIT License**, permitting both academic and commercial use without additional authorization. This license is independent of **FacePhys**, which is governed by a separate non-commercial academic license requiring written authorization for commercial or deployment use—those restrictions do not apply to ME-rPPG.
+
 ## Citation
 ```
 @article{wang2025memory,
